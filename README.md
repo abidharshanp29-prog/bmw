@@ -1,6 +1,6 @@
 # BMW Motion Experience
 
-A React + Vite landing page with a GSAP ScrollTrigger pinned canvas hero. The supplied 480-frame sequence is converted to WebP and organized into six folders under `public/frames`: five folders contain 90 frames each, and the last contains 30.
+A React + Vite landing page with a GSAP ScrollTrigger pinned canvas hero. The supplied 480-frame sequence is converted to WebP and organized into six separate folders directly under `public`: five folders contain 90 frames each, and the last contains 30.
 
 ## Run locally
 

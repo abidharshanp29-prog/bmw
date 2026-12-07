@@ -6,7 +6,7 @@ import './style.css';
 
 gsap.registerPlugin(ScrollTrigger);
 const FRAME_COUNT = 480;
-const framePath = (n) => `./frames/part-${String(Math.ceil(n / 90)).padStart(2, '0')}/frame_${String(n).padStart(4, '0')}.webp`;
+const framePath = (n) => `./part-${String(Math.ceil(n / 90)).padStart(2, '0')}/frame_${String(n).padStart(4, '0')}.webp`;
 
 function useReveal() {
   useEffect(() => {
